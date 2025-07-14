@@ -71,8 +71,8 @@ Contributed scripts for Gitolite.
 mv sitaramc-gitolite-*/* .
 %{__rm} -r sitaramc-gitolite-*
 
-%patch0 -p1
-%patch1 -p1
+%patch -P0 -p1
+%patch -P1 -p1
 
 echo "v%{version}" > src/VERSION # add '-pld' suffix or something if patched
 
