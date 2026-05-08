@@ -1,18 +1,17 @@
---- gitolite3-3.6.3/README.markdown~	2015-04-26 12:38:49.000000000 +0300
-+++ gitolite3-3.6.3/README.markdown	2015-06-12 00:28:16.925575874 +0300
+--- gitolite3/README.markdown.orig	2026-05-08 00:00:00.000000000 +0200
++++ gitolite3/README.markdown	2026-05-08 00:00:00.000000000 +0200
 @@ -63,13 +63,8 @@
  *   make sure your ssh public key from your workstation has been copied as
      $HOME/YourName.pub
- 
+
 -Next, install gitolite by running these commands:
 -
--    git clone git://github.com/sitaramc/gitolite
+-    git clone https://github.com/sitaramc/gitolite
 -    mkdir -p $HOME/bin
 -    gitolite/install -to $HOME/bin
 -
 -Finally, setup gitolite with yourself as the administrator:
 +Next, install gitolite by running this command,
 +setup gitolite with yourself as the administrator:
- 
+
      gitolite setup -pk YourName.pub
- 
