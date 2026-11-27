@@ -1,12 +1,12 @@
 Summary:	Software for hosting git repositories
 Summary(pl.UTF-8):	Narzędzie do hostowania repozytoriów git
 Name:		gitolite3
-Version:	3.6.14
+Version:	3.6.15
 Release:	1
 License:	GPL v2
 Group:		Development/Tools
 Source0:	https://github.com/sitaramc/gitolite/tarball/v%{version}/gitolite-%{version}.tar.gz
-# Source0-md5:	69af3a48929de1e3f486f955acb552fd
+# Source0-md5:	40e62f8597d813836495fb5baae8ccce
 Source1:	gitolite.pl
 Patch0:		%{name}-README.patch
 Patch1:		REF_OR_FILENAME_PATT.patch
